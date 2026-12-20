@@ -8,7 +8,3 @@ I'm currently on a 12-month software engineering placement at Morgan Stanley, wo
 Outside of tech, I enjoy competitive speedcubing, with a sub-9 3x3 average, a former UK ranking of 2nd for 2x2, and 4 WCA podium finishes.
 </p>
 
-<p align="left">
-  <strong>Find me on</strong> <a href="https://www.linkedin.com/in/amaan-omar/">LinkedIn</a><br>
-</p>
-
