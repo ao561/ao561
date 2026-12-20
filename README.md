@@ -10,6 +10,5 @@ Outside of tech, I enjoy competitive speedcubing, with a sub-9 3x3 average, a fo
 
 <p align="left">
   <strong>Find me on</strong> <a href="https://www.linkedin.com/in/amaan-omar/">LinkedIn</a><br>
-  <strong>Email:</strong> <a href="mailto:amaan.omar.dev@gmail.com">amaan.omar.dev@gmail.com</a>
 </p>
 
